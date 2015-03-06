@@ -7,6 +7,7 @@ This document will introduce Mobvista Report API (hereinafter referred to as API
 
 [1. Basic Request URL](https://github.com/mobvistateam/Report-API/wiki/Basic-Request-URL)    
 [2. General Parameters](https://github.com/mobvistateam/Report-API/wiki/General-Parameters)       
-[3. Full Report Example](https://github.com/mobvistateam/Report-API/wiki/Full Report Example)   
+[3. Response](https://github.com/mobvistateam/Report-API/wiki/Response)    
+[4. Full Report Example](https://github.com/mobvistateam/Report-API/wiki/Full Report Example)   
 
 ***
