@@ -1,4 +1,4 @@
-#### Mobvista Report API    
+#### Mobvista Reporting API    
 
 _Version 2.0_    
 
