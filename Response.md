@@ -8,14 +8,15 @@ Example:
 
 a) Offer Report data:    
 ```java
-{"status":1,"msg":[{"offer":"tap4fun_Spartanwars_ru","impression":"74","click":"3","conversion":"0","ctr":"4.05%","cvr":"0.00%","bid_rate":"$0.00","payout":"$0.00","date":"20150117"}]}
+{"status":1,"msg":[{"offer_id":"928","offer":"Flipkart","impression":"1","click":"0","conversion":"0","ctr":"0.00%","cvr":"0.00%","bid_rate":"$0.00","payout":"$0.00","date":"20150418"}]}
 ```
 Name reference：
 ```java
-'offer' => 'campaign',
+'offer_id'=>'campaign_id',
+'offer' => 'app name',
 'impression'=> 'impression',
 'click'=> 'click',
-'conversion' => 'install',
+'conversion'=> 'install',
 'ctr'=> 'ctr',
 'cvr'=> 'cvr',
 'bid_rate' => 'cpi',
