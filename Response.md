@@ -13,7 +13,7 @@ a) Offer Report data:
 Name reference：
 ```java
 'offer_id'=>'campaign_id',
-'offer' => 'app name',
+'offer'=> 'app name',
 'impression'=> 'impression',
 'click'=> 'click',
 'conversion'=> 'install',
