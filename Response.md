@@ -12,7 +12,7 @@ a) Offer Report data:
 ```
 Name reference：
 ```java
-'offer_id'=>'campaign_id',
+'offer_id'=> 'campaign_id',
 'offer'=> 'app name',
 'impression'=> 'impression',
 'click'=> 'click',
